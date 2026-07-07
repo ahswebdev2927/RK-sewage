@@ -1,0 +1,16 @@
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Project specific ignores
+nextjs-rkspetic/node_modules/
+nextjs-rkspetic/.next/
+nextjs-rkspetic/out/
+nextjs-rkspetic/build/
+nextjs-rkspetic/.env*
+nextjs-rkspetic/.vercel/
+nextjs-rkspetic/next-env.d.ts
+nextjs-rkspetic/*.tsbuildinfo

@@ -1,0 +1,38 @@
+/* app/globals.css - SIMPLIFIED VERSION */
+@import "tailwindcss";
+
+@theme {
+  --color-black: #000000;
+  --color-silver: #C0C0C0;
+  --color-golden: #D4AF37;
+  --color-white: #FFFFFF;
+  
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: Poppins, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: var(--font-body);
+    color: var(--color-black);
+    background-color: var(--color-white);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Add fonts in layout.tsx instead */
